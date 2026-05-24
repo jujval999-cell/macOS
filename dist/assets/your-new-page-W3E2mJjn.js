@@ -1,0 +1,1 @@
+import{j as e}from"./index-Cew3NXKp.js";import{C as r}from"./config-global-BwHnWRtc.js";function o(){return e.jsxs(e.Fragment,{children:[e.jsx("title",{children:`Your Page - ${r.appName}`}),e.jsx("div",{children:"Your content here"})]})}export{o as default};
